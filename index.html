@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Kumar | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #050505;
+            color: #e0e0e0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Fixed Header - No more clip-path to prevent cutting the photo */
+        header {
+            background: linear-gradient(135deg, #4b0082 0%, #000000 100%);
+            padding: 80px 0 120px 0;
+            text-align: center;
+            border-bottom: 4px solid #8000ff;
+            box-shadow: 0 10px 30px rgba(128, 0, 255, 0.3);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #bc6ff1;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* Profile Pic Section - Positioned to sit ON TOP of the border */
+        .profile-container {
+            text-align: center;
+            margin-top: -110px; /* Pulls it up halfway onto the header */
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 99;
+        }
+
+        .profile-pic {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #8000ff; /* Purple ring */
+            box-shadow: 0 0 30px rgba(128, 0, 255, 0.8);
+            background-color: #111;
+        }
+
+        /* Content Sections */
+        section {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid rgba(128, 0, 255, 0.2);
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+        }
+
+        h2 {
+            color: #bc6ff1;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Skill Set Styling */
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+        
+        .tech-tag {
+            background: rgba(128, 0, 255, 0.2);
+            border: 1px solid #8000ff;
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .soft-tag {
+            background: rgba(188, 111, 241, 0.1);
+            border: 1px solid rgba(188, 111, 241, 0.4);
+            color: #bc6ff1;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+
+        /* Connect Grid */
+        .social-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .linkedin-btn { background: #0077b5; }
+        .github-btn { background: #222; border: 1px solid #444; }
+        .link-card:hover { transform: scale(1.03); box-shadow: 0 5px 20px rgba(128, 0, 255, 0.4); }
+
+        .project-item {
+            border-left: 3px solid #8000ff;
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        footer { text-align: center; padding: 50px; color: #444; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Nikhil Kumar</h1>
+        <p>Python Backend Developer | Django & Flask Expert</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="profile-container">
+        <img src="niku.jpeg" alt="Nikhil Kumar" class="profile-pic">
+    </div>
+
+    <section>
+        <h2><i class="fas fa-user-circle"></i> Personal Profile</h2>
+        <p>Hi! I am a passionate developer currently in my <strong>8th Semester</strong> at <strong>CGC Jhanjeri (CGCJ) University, Mohali</strong>. I specialize in building scalable applications using <strong>Django</strong> and <strong>Flask</strong>. I have a strong foundation in modern web technologies and love solving complex backend problems.</p>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <p style="font-size: 1.2rem; color: #fff;">B.Tech in Computer Science & Engineering</p>
+        <p>CGC Jhanjeri University, Mohali</p>
+        <p style="color: #bc6ff1;">Batch: 2022 — 2026 | 8th Semester</p>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-layer-group"></i> Skill Set</h2>
+        <div style="margin-bottom: 25px;">
+            <p style="color: #8000ff; font-weight: bold; margin-bottom: 10px;">Technical Expertise</p>
+            <div class="skill-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">HTML5 / CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+        </div>
+        <div>
+            <p style="color: #bc6ff1; font-weight: bold; margin-bottom: 10px;">Soft Skills</p>
+            <div class="skill-tags">
+                <span class="soft-tag">Problem Solving</span>
+                <span class="soft-tag">Leadership</span>
+                <span class="soft-tag">Team Collaboration</span>
+                <span class="soft-tag">Adaptability</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="fas fa-code-branch"></i> Projects</h2>
+        <div class="project-item">
+            <h3>Fake profile detection</h3>
+            <p>Developed a machine learning-based Fake Profile Detection system that analyzes user data to identify suspicious accounts. The model improves online platform security by detecting fraudulent profiles with high accuracy.</p>
+        </div>
+        <div class="project-item">
+            <h3>Food Delivery App</h3>
+            <p>Created a dynamic Food Delivery App with features like menu browsing, cart management, and online ordering. Focused on smooth user experience and efficient backend integration.</p>
+        </div>
+        
+    </section>
+
+    <section>
+        <h2><i class="fas fa-link"></i> Connect With Me</h2>
+        <div class="social-grid">
+            <a href="https://www.linkedin.com/in/nikhilkumar53/" target="_blank" class="link-card linkedin-btn">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/Nikhil0987609" target="_blank" class="link-card github-btn">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+        </div>
+        <p>E-mail : nrana31619@gmail.com</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Nikhil Kumar | nrana31619@gmail.com</p>
+</footer>
+
+</body>
+</html>
